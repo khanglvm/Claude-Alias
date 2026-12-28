@@ -111,6 +111,7 @@ $ claude-alias add
 | Z.AI | `https://api.z.ai/api/anthropic` |
 | DeepSeek | `https://api.deepseek.com` |
 | OpenRouter | `https://openrouter.ai/api/v1` |
+| Vooqi API (伍六七API) | `https://vooqi.xyz` |
 | OpenAI | `https://api.openai.com/v1` |
 | Anthropic | `https://api.anthropic.com` |
 | Google AI | `https://generativelanguage.googleapis.com/v1beta` |
@@ -119,6 +120,8 @@ $ claude-alias add
 | Together AI | `https://api.together.xyz/v1` |
 | Fireworks AI | `https://api.fireworks.ai/inference/v1` |
 | Perplexity | `https://api.perplexity.ai` |
+
+Vooqi API (伍六七API) is a paid third-party API gateway. For Claude Code, use a key from its Claude group and select `ANTHROPIC_AUTH_TOKEN`. Choose model IDs available to that key; GPT-group keys cannot be used for Claude Messages. See the [official connection guide](https://vooqi.xyz/docs/guide.md).
 
 ## Model Environment Variables
 
