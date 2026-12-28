@@ -14,6 +14,7 @@ const PROVIDER_PRESETS = [
     { name: 'Z.AI (GLM Models)', value: 'zai', baseUrl: 'https://api.z.ai/api/anthropic' },
     { name: 'DeepSeek', value: 'deepseek', baseUrl: 'https://api.deepseek.com' },
     { name: 'OpenRouter', value: 'openrouter', baseUrl: 'https://openrouter.ai/api/v1' },
+    { name: 'Vooqi API (伍六七API)', value: 'vooqi', baseUrl: 'https://vooqi.xyz' },
     { name: 'OpenAI', value: 'openai', baseUrl: 'https://api.openai.com/v1' },
     { name: 'Anthropic', value: 'anthropic', baseUrl: 'https://api.anthropic.com' },
     { name: 'Google AI', value: 'google', baseUrl: 'https://generativelanguage.googleapis.com/v1beta' },
